@@ -1,9 +1,15 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Samo</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Samuel</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ssamuelle&label=PROFILE+VIEWS&color=58A6FF&style=for-the-badge" alt="Profile Views" />
+</p>
+
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em> 18, Vietnamese living in Košice.
+- Student at SPSEKE. I enjoy programming... sometimes
+- music lover, i enjoy playing the piano in my free time</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -15,11 +21,12 @@
   <img src="https://www.gitskins.com/api/section/stack?username=ssamuelle&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ssamuelle&theme=github-dark&mode=dark" alt="Samo's GitHub Trophies" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ssamuelle&theme=github-dark&mode=dark" alt="Samuel's GitHub Trophies" />
 </p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ssamuelle&theme=github-dark&mode=dark" alt="ssamuelle's Activity Graph" />
 </p>
+
 
 ## 🛠️ Languages & Tools
 
@@ -42,7 +49,23 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/brookemonk" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:samueldangvan@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/>
+  </a>
+  <a href="https://www.instagram.com/s.dangvan_/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="40" height="40" style="margin: 0 8px;"/>
+  </a>
+</p>
+
+## 🎧 My Music
+
+<p align="center">
+  <a href="https://stats.fm/ssamuelle" target="_blank">
+    <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="stats.fm" width="48" />
+    <br />
+    <strong>Check out my stats.fm profile</strong>
+  </a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ssamuelle&theme=github-dark&mode=dark" />
@@ -54,4 +77,8 @@
   <!---->
 </div>
 
-<p align="center"><sub>Samo · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ssamuelle">GitSkins</a></sub></p>
+<p align="center">
+  <sub>© 2026 Samuel (Samo) · Built with curiosity, coffee & a little procrastination</sub>
+    <br/>
+  <sub>Thanks for visiting my profile!</sub>
+</p>
